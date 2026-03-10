@@ -85,6 +85,7 @@ namespace G_NET_12_OOP03
             Console.WriteLine("\nGroup Discount (5 x 100 EGP): 450 EGP (10% off)");
 
             cinema.CloseCinema();
+
         }
     }
 }
